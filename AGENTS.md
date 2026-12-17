@@ -100,3 +100,7 @@ open -n -W dist/MenuBar.app --args --probe <输出文件> <输入文件> import 
 - 不要绕过 `defaults` 直接写 plist 文件：cfprefsd 不知道，之后它和文件、agent 三方不一致。
 - `NSWorkspace.didLaunchApplicationNotification` 对 LSUIElement 的 App 不发。
 - 没在外接显示器上验证过。
+
+## Git 提交规范
+
+- 提交信息中**不要**添加 `Co-Authored-By: Devin` 或 `Generated with [Devin]` 等任何 AI/工具署名尾行（用户明确要求）。
