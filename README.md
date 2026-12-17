@@ -9,9 +9,13 @@ tricks classic organizers relied on no longer work.
 
 [中文说明](#中文说明)
 
-| Collapsed — clean menu bar | Revealed — everything one click away |
-| --- | --- |
-| ![Collapsed menu bar](Screenshots/collapsed-detail.png) | ![Revealed menu bar](Screenshots/revealed-detail.png) |
+**Collapsed — the menu bar stays clean:**
+
+![Collapsed menu bar](Screenshots/collapsed-detail.png)
+
+**Revealed — one click, and the tucked-away icons are back, right next to the toggle:**
+
+![Revealed menu bar](Screenshots/revealed-detail.png)
 
 ## The problem
 
